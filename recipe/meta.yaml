@@ -1,5 +1,5 @@
 {% set name = "libnvjpeg" %}
-{% set version = "13.3.2.43" %}
+{% set version = "13.3.3.94" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -13,10 +13,10 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "43793997b5c21929a31a0fa8d3a1fa4f20c20ac519d5b0dd3969166ea2f55cf3" %}  # [linux64]
-{% set sha256 = "431e9715e9f7b719abd6957c51d7d33b0d392cc397d5bf6bec3a18fb923aa19d" %}  # [aarch64]
-{% set sha256 = "f33c0dc9aa6424347ccbd68f5a3f14c2aab5f5849214a9bb3be92ae104222d1b" %}  # [win64]
-{% set sha256 = "38f3267f6b8451cbf53262daec432ac18f549b8087f25201d37bd776e5697956" %}  # [win and arm64]
+{% set sha256 = "88277e2bfbb3ef1e58c841c376d395bae62d33037053a524a7d3a8914a71d6e7" %}  # [linux64]
+{% set sha256 = "7a8508d96257a3e4ce4c35a815137c2865f087397196b51d0d8cf49627115204" %}  # [aarch64]
+{% set sha256 = "425af407073779ba54c30fcd38cc83893da3defe3a5972982647d966aedd9092" %}  # [win64]
+{% set sha256 = "bf81563684087b493c09325eb128161537286ac8e2f7f8812f66e516afd37819" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}-split
